@@ -1,16 +1,16 @@
-## Hi there 👋
+# Sup, I'm CoralCanyon97 🚀
 
-<!--
-**CoralCanyon97/CoralCanyon97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · Dart
 
-Here are some ideas to get you started:
+> Thinking in code. 🧠 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Never far from language learning
+- Usually outside when the weather cooperates
+- 🗣️ Danish & Korean speaker
+- 🔭 Currently building a tiny web service
+- 🎯 Interested in type systems and automation
+- 📍 Based in Gurgaon, India
+- 🔨 Building an open-source library
+- 🧪 Exploring automation
+
+_Thanks for stopping by!_
